@@ -30,3 +30,13 @@ Settings
 - Stripe Connection
 - Organisation
 - Export Bookings
+
+Bookings
+
+- List Page
+- Booking Export / Print View
+- Gantt View
+- Table View Beta
+- Add Walk-in
+- Add Booking
+- Wait List
